@@ -43,6 +43,7 @@ jobs:
           NAVER_AD_SECRET: ${{ secrets.NAVER_AD_SECRET }}
           NAVER_AD_CUSTOMER_ID: ${{ secrets.NAVER_AD_CUSTOMER_ID }}
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}   # 유튜브 인기 뉴스 영상 → 글감 후보(2026-12-14)
           NAVER_USAGE_FILE: ${{ github.workspace }}/src/issue_finder/radar_data/naver_api_usage.json
           NAVER_SEARCH_DAILY_CAP: "8000"
           NAVER_SEARCH_MONTHLY_CAP: "240000"
